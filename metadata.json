@@ -1,0 +1,6 @@
+{
+  "name": "Goodbye Tobacco Poster Journey",
+  "description": "An interactive digital poster and AI-powered journey of quitting tobacco, offering dual visual contrasts, health recovery calculators, daily breathing tools, and a personalized motivational pledge card generator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
